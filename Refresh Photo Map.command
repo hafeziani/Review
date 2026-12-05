@@ -1,6 +1,6 @@
 #!/bin/bash
 # Double-click this file in Finder to scan for new/removed photos and update
-# photo-map.html. Runs refresh_photo_map.py in this same folder.
+# index.html. Runs refresh_photo_map.py in this same folder.
 
 # cd to the folder this file lives in, regardless of where it's launched from.
 cd "$(dirname "${BASH_SOURCE[0]}")" || exit 1

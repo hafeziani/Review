@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Rolling backup written by refresh_photo_map.py, plus old manual backups
+*.bak
+*.bak[0-9]
+
+# Claude Code worktrees
+.claude/
